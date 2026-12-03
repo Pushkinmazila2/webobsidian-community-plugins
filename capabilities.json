@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-10-24T08:12:43.168Z",
-  "hash": "0ab2f2dd9689",
-  "namesHash": "21e0b14c5315",
-  "source": {"repo":"Pushkinmazila2/webobsidian","ref":"test/github-storage","commit":"5bdce690a79a04f6040b2c57368cf80ebf317438"},
-  "api": {"declared":"1.12.7","dts":"1.14.4"},
-  "totals": {"ok":660,"partial":4,"noop":3,"missing":22},
+  "generatedAt": "2026-12-03T02:29:25.037Z",
+  "hash": "a62ca794cd3c",
+  "namesHash": "814549c06ce8",
+  "source": {"repo":"Pushkinmazila2/webobsidian","ref":"test/github-storage","commit":"7d9d14777497e51f4a2fbc2a4a739455d403fb6c"},
+  "api": {"declared":"1.12.7","dts":"1.16.0"},
+  "totals": {"ok":660,"partial":4,"noop":3,"missing":25},
   "classes": {
     "AbstractInputSuggest": {"present":true,"ok":["getValue","limit","onSelect","selectSuggestion","setValue"],"partial":[],"noop":[],"missing":[]},
     "AbstractTextComponent": {"present":true,"ok":["getValue","inputEl","onChange","onChanged","setDisabled","setPlaceholder","setValue"],"partial":[],"noop":[],"missing":[]},
@@ -32,7 +32,7 @@
     "EditorSuggest": {"present":true,"ok":["context","getSuggestions","limit","onTrigger","setInstructions"],"partial":[],"noop":[],"missing":[]},
     "Events": {"present":true,"ok":["off","offref","on","trigger","tryTrigger"],"partial":[],"noop":[],"missing":[]},
     "ExtraButtonComponent": {"present":true,"ok":["extraSettingsEl","onClick","setDisabled","setIcon","setTooltip"],"partial":[],"noop":[],"missing":[]},
-    "FileManager": {"present":true,"ok":["generateMarkdownLink","getAvailablePathForAttachment","getNewFileParent","processFrontMatter","promptForDeletion","renameFile","trashFile"],"partial":[],"noop":[],"missing":[]},
+    "FileManager": {"present":true,"ok":["generateMarkdownLink","getAvailablePathForAttachment","getNewFileParent","processFrontMatter","promptForDeletion","renameFile","trashFile"],"partial":[],"noop":[],"missing":["createNewNote"]},
     "FileSystemAdapter": {"present":true,"ok":["append","appendBinary","copy","exists","getBasePath","getFilePath","getFullPath","getName","getResourcePath","list","mkdir","process","read","readBinary","remove","rename","rmdir","stat","trashLocal","trashSystem","write","writeBinary"],"partial":[],"noop":[],"missing":["static mkdir","static readLocalFile"]},
     "FileValue": {"present":true,"ok":["isTruthy","toString"],"partial":[],"noop":[],"missing":[]},
     "FileView": {"present":true,"ok":["allowNoFile","canAcceptExtension","file","getDisplayText","getState","navigation","onLoadFile","onRename","onUnloadFile","onload","setState"],"partial":[],"noop":[],"missing":[]},
@@ -62,7 +62,7 @@
     "NullValue": {"present":true,"ok":["static value","toString"],"partial":[],"noop":["isTruthy"],"missing":[]},
     "NumberValue": {"present":true,"ok":["static type"],"partial":[],"noop":[],"missing":[]},
     "ObjectValue": {"present":true,"ok":["get","isEmpty","isTruthy","static type","toString"],"partial":[],"noop":[],"missing":[]},
-    "Plugin": {"present":true,"ok":["addCommand","addRibbonIcon","addSettingTab","addStatusBarItem","app","loadData","manifest","onExternalSettingsChange","onUserEnable","onload","registerBasesView","registerCliHandler","registerEditorExtension","registerEditorSuggest","registerExtensions","registerHoverLinkSource","registerMarkdownCodeBlockProcessor","registerMarkdownPostProcessor","registerObsidianProtocolHandler","registerView","removeCommand","saveData","settings"],"partial":[],"noop":[],"missing":[]},
+    "Plugin": {"present":true,"ok":["addCommand","addRibbonIcon","addSettingTab","addStatusBarItem","app","loadData","manifest","onExternalSettingsChange","onUserEnable","onload","registerBasesView","registerCliHandler","registerEditorExtension","registerEditorSuggest","registerExtensions","registerHoverLinkSource","registerMarkdownCodeBlockProcessor","registerMarkdownPostProcessor","registerObsidianProtocolHandler","registerView","removeCommand","saveData","settings"],"partial":[],"noop":[],"missing":["registerPropertyType"]},
     "PluginSettingTab": {"present":true,"ok":["getControlValue","getSettingDefinitions","setControlValue"],"partial":[],"noop":[],"missing":[]},
     "PopoverSuggest": {"present":true,"ok":["app","close","onHistoryBack","open","renderSuggestion","scope","selectSuggestion"],"partial":[],"noop":[],"missing":[]},
     "PrimitiveValue": {"present":true,"ok":["isTruthy","toString"],"partial":[],"noop":[],"missing":[]},
@@ -133,6 +133,7 @@
     "loadMathJax": "ok",
     "loadMermaid": "ok",
     "loadPdfJs": "ok",
+    "loadPixi": "missing",
     "loadPrism": "ok",
     "normalizePath": "ok",
     "parseFrontMatterAliases": "ok",
@@ -198,6 +199,7 @@
     "zlib": "unavailable"
   },
   "feasibility": {
+    "FileManager.createNewNote": "easy",
     "FileSystemAdapter.mkdir": "impossible",
     "FileSystemAdapter.readLocalFile": "impossible",
     "MarkdownEditView": "hard",
@@ -220,8 +222,10 @@
     "MarkdownPreviewView.rerender": "hard",
     "MarkdownPreviewView.set": "hard",
     "NullValue.isTruthy": "hard",
+    "Plugin.registerPropertyType": "easy",
     "WorkspaceItem.getContainer": "hard",
     "WorkspaceItem.getRoot": "hard",
-    "livePreviewState": "medium"
+    "livePreviewState": "medium",
+    "loadPixi": "easy"
   }
 }
